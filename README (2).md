@@ -33,7 +33,7 @@ Read the full report: `Lost_and_Found_Report.pdf`
 Group project by five students. Submitted by Shinjini Ghosh.
 
 ## My contribution
-(Write 2 lines here about what you did.)
+I worked on the CSV data storage and the search feature of the app.
 
 ## What I learned
 - Building a GUI with Tkinter
